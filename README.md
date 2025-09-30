@@ -2,8 +2,8 @@
 
 Hey, I'm Enzo Braz!
 
-💻 Frontend Developer & 🎨 UI/UX Designer
-I bring ideas to life through clean code and thoughtful design.
+💻 Frontend Developer & 🎨 UI/UX Designer <br>
+I bring ideas to life through clean code and thoughtful design.<br>
 From wireframes to deploy, I enjoy building digital experiences that are not only functional but also delightful.
 
 ## 🚀 About Me
